@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">البحث عن فيديوهات</string>
+    <string name="search_hint">ابحث في يوتيوب</string>
+    <string name="search">بحث</string>
+    <string name="sort_by">الترتيب حسب</string>
+    <string-array name="order_labels">
+        <item>الصلة بالبحث</item>
+        <item>عدد المشاهدات</item>
+        <item>التقييم</item>
+    </string-array>
+    <string name="start_search">ماذا تريد أن تشاهد؟\nاكتب موضوعًا للبحث عنه في يوتيوب.</string>
+    <string name="loading">جارٍ البحث عن فيديوهات</string>
+    <string name="empty_query">اكتب كلمة للبحث أولًا.</string>
+    <string name="missing_key">أضف YOUTUBE_API_KEY في ملف local.properties ثم أعد بناء التطبيق.</string>
+    <string name="invalid_key">رفض يوتيوب مفتاح API. تأكد من صحة المفتاح والقيود المفروضة عليه.</string>
+    <string name="access_error">تعذّر الوصول. تأكد من تفعيل خدمة YouTube Data API v3.</string>
+    <string name="quota_error">وصلت إلى الحد المسموح لطلبات البحث. حاول لاحقًا.</string>
+    <string name="network_error">تعذّر الاتصال. تأكد من اتصالك بالإنترنت وحاول مجددًا.</string>
+    <string name="request_timeout">انتهت مهلة الاتصال. حاول مجددًا.</string>
+    <string name="no_results">لم نجد فيديوهات.\nجرّب كلمات بحث أخرى.</string>
+    <string name="response_error">تعذّرت قراءة النتائج. حاول مجددًا.</string>
+    <string name="no_description">لا يوجد وصف لهذا الفيديو.</string>
+    <string name="search_again">توقّف البحث. اضغط على بحث للمحاولة مرة أخرى.</string>
+</resources>
