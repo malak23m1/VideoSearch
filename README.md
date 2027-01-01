@@ -45,7 +45,7 @@ Author: Malak Selmi
 
 ## Demo Video
 
-[Watch the 3-5 minute walkthrough on Google Drive](PUT_YOUR_VIDEO_LINK_HERE)
+https://drive.google.com/file/d/1qAhdSZyzgzpbVtzcB9EoWF-VLCfQJMkD/view?usp=drivesdk
 
 ## Notes
 
